@@ -1,0 +1,39 @@
+.cosmetic-wrapper {
+  display: flex;
+  gap: 37px;
+}
+
+
+.wrapper-text h3 {
+  font-size: 30px;
+  line-height: 40px;
+}
+
+.c-icons {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 43px;
+}
+
+.star1 {
+  color: rgba(255, 192, 70, 1);
+}
+
+.c-p1 {
+  font-size: 20px;
+  line-height: 32px;
+  padding-bottom: 79px;
+  color: rgba(85, 85, 85, 1);
+}
+
+.c-p2 {
+  font-size: 30px;
+  line-height: 40px;
+  color: black;
+}
+
+.c-p3 {
+  font-size: 20px;
+  line-height: 24px;
+  color: rgba(85, 85, 85, 1);
+}

@@ -1,0 +1,65 @@
+.customers-wrapper {
+  width: 100%;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 200px;
+  padding: 58px 173px;
+  background-color: rgba(253, 248, 245, 1);
+}
+
+.products {
+  width: 186px;
+  padding-left: 176px;
+}
+
+.products h3 {
+  width: 141px;
+  font-size: 50px;
+  text-decoration: underline;
+  padding-bottom: 30px;
+}
+
+.products p {
+  width: 186px;
+  font-size: 24px;
+  color: rgba(85, 85, 85, 1);
+}
+
+.sales {
+  width: 186px;
+
+}
+
+.sales h3 {
+  width: 113px;
+  font-size: 50px;
+  text-decoration: underline;
+  padding-bottom: 30px;
+}
+
+.sales p {
+width: 126px;
+font-size: 24px;
+color: rgba(85, 85, 85, 1)
+}
+
+.happy-customers {
+  width: 186px;
+  padding-right: 200px;
+}
+
+.happy-customers h3 {
+  width: 148px;
+  font-size: 50px;
+  text-decoration: underline;
+  padding-bottom: 30px;
+}
+
+.happy-customers p {
+width: 179px;
+font-size: 24px;
+color: rgba(85, 85, 85, 1)
+}
+

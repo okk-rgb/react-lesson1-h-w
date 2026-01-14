@@ -1,0 +1,11 @@
+.companies-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.companies-wrapper img {
+  width: 1172px;
+}

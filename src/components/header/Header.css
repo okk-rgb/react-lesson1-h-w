@@ -1,0 +1,19 @@
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-list {
+display: flex;
+gap: 40px;
+}
+
+a {
+  color: black;
+}
+
+.icons {
+  display: flex;
+  gap: 20px;
+}
